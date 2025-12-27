@@ -1,0 +1,23 @@
+body { font-family: 'Poppins','Inter',sans-serif; background:#f4f8fc; }
+.header-gradient {
+  background: linear-gradient(90deg, #2BB7DA, #5EE7C6);
+  color: #fff;
+  padding: 28px 0 18px 0;
+  box-shadow: 0 6px 24px -16px #2BB7DA;
+  border-bottom-left-radius: 18px;
+  border-bottom-right-radius: 18px;
+}
+.card { border-radius: 12px; box-shadow:0 4px 18px 0 rgba(46,182,218,.09); transition:.18s cubic-bezier(.4,0,.2,1);}
+.card:hover { transform: scale(1.025); box-shadow:0 8px 28px 0 rgba(94,231,198,.19);}
+.badge-available { background: #3DC777; color: #fff; }
+.badge-booked { background: #E94444; color: #fff; }
+.navbar-brand { font-weight:600; font-size:1.45rem; letter-spacing:-1px;}
+.flash { position:relative; z-index:88; animation:slideDown .6s; }
+@keyframes slideDown { from {top:-44px;opacity:0;} to {top:0;opacity:1;}}
+.btn,.form-control { border-radius:8px;}
+.modal-content { border-radius: 12px;}
+input[type="date"]::-webkit-input-placeholder { color: #B2BDC8;}
+::-webkit-scrollbar { width:7px; background:#eee;}
+::-webkit-scrollbar-thumb { background:#2BB7DA;}
+.table td,.table th { vertical-align:middle;}
+@media (max-width:600px) { .card-group{display:block;} .card{margin-bottom:14px;} }
